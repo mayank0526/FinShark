@@ -45,4 +45,4 @@ jobs:
          name: Finshark-publish
 
      - name: Verify Artifact
-       run: ls -la
+       run: find .-type f
