@@ -43,6 +43,7 @@ jobs:
        uses: actions/download-artifact@v4
        with:
          name: Finshark-publish
+         path: ./deploy
 
      - name: Verify Artifact
        run: find . -type f
