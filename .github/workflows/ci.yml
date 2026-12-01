@@ -46,3 +46,6 @@ jobs:
 
      - name: Verify Artifact
        run: find . -type f
+
+     - name: Run application
+       run: dotnet api.dll
