@@ -3,7 +3,7 @@ name: FinShark CI
 on:
  push:
     branches:
-        -main
+        - main
 
 jobs: 
   build:
